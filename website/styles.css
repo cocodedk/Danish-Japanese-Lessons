@@ -330,6 +330,7 @@ body:lang(ja) .steps p { font-size: 1.075rem; }
   font-weight: 700;
   font-size: 1.25em;
   line-height: 1.3;        /* keeps the surrounding line boxes even */
+  white-space: nowrap;     /* a short Japanese example never splits across two lines */
 }
 
 .inline-ja--red { color: var(--red); }

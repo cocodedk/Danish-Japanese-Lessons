@@ -136,7 +136,7 @@ export default function Home() {
               <LessonCard
                 number={1}
                 title="Alfabetet"
-                summary="Start her: læseretning, 32 bogstaver og seks vokaltegn"
+                summary="Start her: læseretning, 46 kana og seks lydtegn"
                 progress={`${cleared} af ${ALPHABET_TOTAL} set eller øvet`}
                 to="/lesson/alphabet"
               />
