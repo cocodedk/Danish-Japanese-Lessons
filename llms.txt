@@ -1,6 +1,6 @@
 # Danish-Japanese Lessons
 
-> A free, static, mobile-first web app that teaches Danish speakers to read and write Japanese from zero prior knowledge.
+> A free, static, mobile-first web app that teaches Danish speakers to hear, say, read and write Japanese from zero prior knowledge.
 
 Danish-Japanese Lessons teaches Japanese (kana and the first kanji) with Danish as the language of instruction. It assumes no spoken, written, or reading knowledge, while also serving heritage speakers and hesitant readers. The course opens with orientation (kana read left to right) and the two pronunciation guides before the recommended sequence: the 46 hiragana with stroke order, the six marks ゛ ゜ ー っ ゃ ょ, katakana for names and loanwords, the numbers 一–十, and the first vocabulary. Every app-owned Japanese item has Danish help, Danish-friendly pronunciation, and standard Tokyo IPA (phonemic, without pitch marks). Lessons stay freely reachable; short deterministic puzzle breaks are optional and use only material already introduced. Loanword bridges (コーヒー/kaffe, ホテル/hotel, パン, …) connect the two languages with honest one-line histories.
 
