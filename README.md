@@ -43,7 +43,7 @@ Lær at tale japansk. Læs og skriv, når du vil.
 - Short tap-only puzzle breaks use material already taught. They are skippable, replayable, and
   never unlock required content.
 - An on-screen Japanese keyboard supports typing without a Japanese keyboard layout installed.
-- Free and open source, Apache-2.0.
+- Free and open source, MITNC-1.0.
 
 ## Try it
 
